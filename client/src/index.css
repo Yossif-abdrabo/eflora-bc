@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-flora-50 text-gray-800 antialiased;
+}
+
+/* Leaflet sits underneath our overlays (sidebar drawer, modal) */
+.leaflet-container {
+  @apply h-full w-full z-0;
+}
